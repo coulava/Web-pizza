@@ -1,0 +1,225 @@
+<!doctype html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    .bg-header {
+    background-image: url('img/hero.jpeg');
+    background-size: cover;
+}
+
+.bg-about-us {
+    background-image: url('img/about-us.jpeg');
+    background-size: cover;
+}
+
+.bg-follow-us {
+    background-image: url('img/follow-us.jpeg');
+    background-size: cover;
+}
+
+
+
+    .bg-shadow {
+      background-color: rgba(27, 27, 27, 0.6);
+    }
+
+    @font-face {
+      font-family: 'Playball';
+      src: url('font/Playball-Regular.ttf');
+    }
+
+    .playball {
+      font-family: Playball;
+    }
+
+    .content h1 {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+  <!--Section Header-->
+  <div class="w-full h-dvh bg-header">
+    <div class="bg-shadow w-full h-full">
+      <!--Navbar-->
+      <div class="w-full flex items-center gap-10 p-10 justify-between">
+        <!--Logo-->
+        <img src="img-piza/logo (2).png" alt="Logo" class="w-40 h-40 rounded-full">
+        <!--Menu-->
+        <div class="text-white font-semibold text-2xl flex flex-wrap gap-11">
+          <span>Menu</span>
+          <span>Catering Menu</span>
+          <span>Contact</span>
+          <span>Hiring</span>
+        </div>
+
+        <!--Sosmed-->
+        <div class="flex items gap-5 justify-center">
+          <!-- sosmed -->
+          <div class="flex gap-5 justify-center">
+            <span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="white" viewBox="0 0 24 24">
+                <rect width="24" height="24" rx="4" fill="#1877F2" />
+                <path
+                  d="M16.67 8.667h-2.003V7.333c0-.486.323-.6.55-.6h1.427V4.667l-1.963-.007c-2.18 0-2.684 1.635-2.684 2.684v1.323H9.333v2.333h1.664V19.333h3.003v-8.333h2.003l.003-2.333z"
+                  fill="white" />
+              </svg>
+            </span>
+
+            <span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="white" viewBox="0 0 24 24">
+                <rect width="24" height="24" rx="4" fill="#1DA1F2" />
+                <path
+                  d="M19.633 7.997c.013.176.013.353.013.53 0 5.39-4.104 11.61-11.61 11.61-2.307 0-4.453-.676-6.263-1.84.32.038.637.051.97.051 1.92 0 3.688-.652 5.096-1.747-1.797-.038-3.317-1.22-3.843-2.85.252.038.504.064.77.064.37 0 .74-.051 1.085-.14-1.877-.378-3.29-2.036-3.29-4.027v-.051c.553.307 1.19.49 1.867.514a4.07 4.07 0 0 1-1.813-3.39c0-.748.202-1.45.553-2.053a11.63 11.63 0 0 0 8.437 4.28c-.064-.299-.102-.611-.102-.923 0-2.25 1.825-4.075 4.075-4.075 1.173 0 2.234.494 2.978 1.29.923-.176 1.797-.52 2.58-.984-.302.943-.943 1.733-1.78 2.23.82-.102 1.606-.316 2.336-.637-.553.812-1.25 1.523-2.057 2.09z"
+                  fill="white" />
+              </svg>
+            </span>
+
+            <span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="white" viewBox="0 0 24 24">
+                <rect width="24" height="24" rx="4" fill="#E1306C" />
+                <path
+                  d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zm0 7.92a3.12 3.12 0 1 1 0-6.24 3.12 3.12 0 0 1 0 6.24zm6.24-8.16a1.12 1.12 0 1 1-2.24 0 1.12 1.12 0 0 1 2.24 0zm3.12 1.14c-.07-1.48-.41-2.8-1.5-3.89C18.8 2.17 17.48 1.83 16 1.76 14.52 1.69 9.48 1.69 8 1.76 6.52 1.83 5.2 2.17 4.14 3.23c-1.09 1.09-1.43 2.41-1.5 3.89C2.69 9.48 2.69 14.52 2.76 16c.07 1.48.41 2.8 1.5 3.89 1.06 1.06 2.38 1.4 3.86 1.47 1.48.07 6.52.07 8 .01 1.48-.07 2.8-.41 3.86-1.47 1.09-1.09 1.43-2.41 1.5-3.89.07-1.48.07-6.52 0-8zm-2.8 9.72a3.37 3.37 0 0 1-1.9 1.9c-1.32.52-4.45.4-5.56.4s-4.24.12-5.56-.4a3.37 3.37 0 0 1-1.9-1.9c-.52-1.32-.4-4.45-.4-5.56s-.12-4.24.4-5.56a3.37 3.37 0 0 1 1.9-1.9c1.32-.52 4.45-.4 5.56-.4s4.24-.12 5.56.4a3.37 3.37 0 0 1 1.9 1.9c.52 1.32.4 4.45.4 5.56s.12 4.24-.4 5.56z"
+                  fill="white" />
+              </svg>
+            </span>
+          </div>
+        </div>
+      </div>
+      <!--end Navbar-->
+
+      <!-- start title-->
+      <div class="w-full flex justify-center">
+        <div class="flex flex-col items-center">
+          <div class="playball text-[80px] text-amber-100 font-bold">PIZZA</div>
+          <div class="text-[80px] text-white font-bold">DONE RIGHT</div>
+        </div>
+        <!--end title-->
+      </div>
+    </div>
+  </div>
+  <!--end-->
+  <!--launch special-->
+  <div class="w-full bg-white p-20 flex flex-wrap justify-center">
+    <!--Section text-->
+    <div class="w-full md:w-1/2 text-center p-5 flex flex-col gap-4">
+      <div class="text-red-600 text-6xl playball">
+        Lunch Specials
+      </div>
+      <strong class="text-2xl text-gray-700">
+        2 potong pizza keju dan minum Rp20.000
+      </strong>
+      <span>
+        pajak 50% (tambahan soft drink)
+      </span>
+      <strong class="text-2xl text-gray-700">
+        1 potong pizza keju dan roti garlic kecil Rp18.000
+      </strong>
+      <span>
+        pajak 50% (tambahan soft drink)
+      </span>
+      <strong class="text-2xl text-gray-700">
+        Tersedia Senin - Sabtu jam 11 siang - 3 sore
+      </strong>
+      <span>
+        <strong>Promo terbatas!</strong>
+      </span>
+    </div>
+    <!-- end Section text-->
+    <!--Section image-->
+    <div class="w-full md:w-1/3 p-5">
+      <img src="img-piza/special-lunch.jpeg" alt="Pizza Lunch Specials" class="size-96 rounded-full">
+    </div>
+  </div>
+  <!-- end Section image-->
+  <!--start about us section-->
+  <div class="w-full h-full bg-about-us ">
+    <div class="bg-shadow 2 w-full h-145">
+      <div class="w-full flex justify-center">
+        <div class="flex flex-col items-center">
+          <div class="playball text-[70px] text-white font-bold  text-center p-7">
+            About Us
+          </div>
+          <div class="w-2/3 md:w-1/2 text-center justify-center p-5">
+            <h1 class="playball text-white text-2xl text-center px-1">
+              New York Pizza diubah menjadi 500 Degrees New York Style Pizzeria pada awal 2016. Perubahan ini dibuat
+              untuk memisahkan diri kami dari pizzeria lain di daerah tersebut. Kepuasan pelanggan sangat penting bagi
+              kami. Kami berusaha memberikan kepada pelanggan kami makanan dan pelayanan terbaik yang mungkin. Satu hal
+              yang akan Anda hargai adalah kualitas bahan yang kami gunakan di restoran kami.
+            </h1>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End Text Section -->
+  <!-- Hours -->
+  <section id="hours" class="py-20 text-center bg-white">
+    <h2 class="text-9xl text-red-600 mb-10 playball">Hours</h2>
+    <div class="flex flex-wrap justify-center gap-12 text-lg">
+      <p>Monday - Thursday<br><strong>11AM - 9PM</strong></p>
+      <p>Friday<br><strong>11AM - 11PM</strong></p>
+      <p>Saturday<br><strong>11AM - 10PM</strong></p>
+      <p>Sunday<br><strong>CLOSED</strong></p>
+    </div>
+  </section>
+  <!-- End Hours Section -->
+  <!-- icon -->
+  <!-- Follow Us -->
+   <div class="w-full bg-follow-us">
+    <div class="bg-shadow 2 w-full h-full flex flex-col items-center justify-center py-10">
+      <h2 class="text-6xl playball text-white font-bold mb-3">Follow Us</h2>
+      <p class="text-white text-lg mb-10">#500degreespizzeria</p>
+      
+      <!-- Sosial Media Icons -->
+      <div class="flex gap-10 mb-12">
+        <!-- Facebook -->
+        <a href="#" class="bg-pink-300 w-16 h-16 flex items-center justify-center rounded-full">
+          <i class="fab fa-facebook-f text-black text-3xl"></i>
+        </a>
+        <!-- Instagram -->
+        <a href="#" class="bg-pink-300 w-16 h-16 flex items-center justify-center rounded-full">
+          <i class="fab fa-instagram text-black text-3xl"></i>
+        </a>
+        <!-- TikTok -->
+        <a href="#" class="bg-pink-300   w-16 h-16 flex items-center justify-center rounded-full">
+          <i class="fab fa-tiktok text-black text-3xl"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- End Follow Us -->
+
+
+  <!-- Footer -->
+  <footer class="bg-red-700 text-white text-center py-10">
+    <!-- Alamat -->
+    <div class="mb-5 font-semibold">
+      6037 SOUTH BLVD CHARLOTTE, NC &nbsp; • &nbsp; 704-554-6601 &nbsp; 704-554-6602
+    </div>
+    
+    <!-- Menu Footer -->
+    <div class="flex justify-center gap-10 mb-5 font-bold uppercase">
+      <a href="#" class="hover:underline">Home</a>
+      <a href="#" class="hover:underline">Menu</a>
+      <a href="#" class="hover:underline">Catering Menu</a>
+      <a href="#" class="hover:underline">Hiring</a>
+    </div>
+    
+    <!-- Copyright -->
+    <div class="text-sm mt-5">
+      © 500degreespizzeria 2016 &nbsp; • &nbsp; All rights reserved. &nbsp; 
+    </div>
+  </footer>
+  <!-- End Footer -->
+
+</body>
+
+</html>
